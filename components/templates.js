@@ -1,5 +1,5 @@
 // Loads every component template (<name>/<name>.xml next to <name>/<name>.js) as one <templates> body.
-const FILES = ["app", "blog-page", "home-page", "language-switcher", "post-card", "post-page", "product-card", "product-row", "products-page", "seo", "site-footer", "site-header"];
+const FILES = ["app", "blog-page", "home-page", "language-switcher", "post-card", "post-page", "product-card", "product-row", "products-page", "seo", "site-footer", "site-header", "support-page"];
 
 /** Removes the outer <templates> tag so several template files can share one root. */
 const stripTemplatesWrapper = (xml) => xml.replace(/^\s*<templates[^>]*>/, "").replace(/<\/templates>\s*$/, "");

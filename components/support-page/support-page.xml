@@ -1,0 +1,26 @@
+<templates xml:space="preserve">
+  <t t-name="page.support">
+    <div>
+      <Seo title="t('Support | The Base')" description="t('Send feedback or ask for help. Write to the Base community team and we will reply by email.')"/>
+      <section class="container py-5 support-page">
+        <Typography variant="'h1'" className="'display-6 fw-bold'"><t t-esc="t('Support')"/></Typography>
+        <Typography variant="'lead'" className="'text-body-secondary'"><t t-esc="t('Found a bug, have an idea, or need help? Tell us below.')"/></Typography>
+        <Card className="'mt-3'">
+          <CardBody className="'d-flex flex-column gap-3 p-4'">
+            <Input label="t('Name')" value="state.name" onInput="(v) => state.name = v" autocomplete="'name'"/>
+            <Input label="t('Email')" type="'email'" value="state.email" onInput="(v) => state.email = v" autocomplete="'email'" errorText="state.errors.email"/>
+            <Input label="t('Subject')" value="state.subject" onInput="(v) => state.subject = v"/>
+            <Textarea label="t('Message')" rows="6" maxLength="1500" value="state.message" onInput="(v) => state.message = v" errorText="state.errors.message"/>
+            <div>
+              <Button icon="'send'" label="t('Send feedback')" onClick="send"/>
+            </div>
+            <Alert t-if="state.sent">
+              <AlertDescription><t t-esc="t('Your mail app should open with the message ready. Press send there. If nothing opens, write to')"/> <a t-att-href="links.mail"><t t-esc="email"/></a>.</AlertDescription>
+            </Alert>
+          </CardBody>
+        </Card>
+        <Typography variant="'small'" className="'text-body-secondary mt-3 mb-0'"><t t-esc="t('The Base is a product brand name of UNICUBE JSC.')"/></Typography>
+      </section>
+    </div>
+  </t>
+</templates>

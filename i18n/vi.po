@@ -166,3 +166,45 @@ msgstr "Blog"
 
 msgid "/blog/feed.xml"
 msgstr "/blog/feed.vi.xml"
+
+msgid "Support | The Base"
+msgstr "Hỗ trợ | The Base"
+
+msgid "Send feedback or ask for help. Write to the Base community team and we will reply by email."
+msgstr "Gửi phản hồi hoặc nhờ hỗ trợ. Hãy viết cho nhóm cộng đồng Base và chúng tôi sẽ trả lời qua email."
+
+msgid "Support"
+msgstr "Hỗ trợ"
+
+msgid "Found a bug, have an idea, or need help? Tell us below."
+msgstr "Gặp lỗi, có ý tưởng hoặc cần trợ giúp? Hãy cho chúng tôi biết bên dưới."
+
+msgid "Name"
+msgstr "Tên"
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Subject"
+msgstr "Tiêu đề"
+
+msgid "Message"
+msgstr "Nội dung"
+
+msgid "Send feedback"
+msgstr "Gửi phản hồi"
+
+msgid "Enter a valid email so we can reply."
+msgstr "Nhập email hợp lệ để chúng tôi trả lời."
+
+msgid "Write your message."
+msgstr "Hãy nhập nội dung."
+
+msgid "Feedback from thebase.vn"
+msgstr "Phản hồi từ thebase.vn"
+
+msgid "Your mail app should open with the message ready. Press send there. If nothing opens, write to"
+msgstr "Ứng dụng email sẽ mở với nội dung đã soạn sẵn. Hãy bấm gửi ở đó. Nếu không có gì mở ra, hãy viết tới"
+
+msgid "The Base is a product brand name of UNICUBE JSC."
+msgstr "The Base là tên thương hiệu sản phẩm của Công ty Cổ phần UNICUBE."
