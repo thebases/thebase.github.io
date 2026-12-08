@@ -10,6 +10,7 @@ Chính sách bảo mật này của Chúng tôi đề cập các nội dung sau:
 
 - Chính sách bảo mật thông tin
 - Chính sách bảo mật thanh toán
+- Dữ liệu người dùng Google (Google API Services)
 
 ### 2. Các điều khoản chung của các chính sách nêu trên:
 
@@ -384,6 +385,49 @@ Trong phạm vi pháp luật cho phép, Chúng Tôi không chịu trách nhiệm
 - Sự cố kỹ thuật, lỗi hệ thống hoặc vi phạm nghĩa vụ bảo mật từ phía Đối tác Cổng Thanh Toán hoặc Ngân hàng, nằm ngoài phạm vi kiểm soát hợp lý của Chúng Tôi;
 - Việc Khách hàng để lộ thông tin thẻ, thông tin xác thực thanh toán do lỗi chủ quan hoặc sử dụng thiết bị, phần mềm hoặc mạng không an toàn.
 - Chúng Tôi cam kết phối hợp với các bên liên quan để bảo vệ quyền lợi hợp pháp của Khách hàng trong phạm vi trách nhiệm và theo quy định pháp luật.
+
+## C. Dữ liệu người dùng Google (Google API Services)
+Mục này áp dụng khi Khách hàng đăng nhập bằng Google hoặc cho phép ứng dụng, dịch vụ của Chúng Tôi truy cập dữ liệu Google của mình thông qua Google API ("Dữ liệu người dùng Google"). Nếu có mâu thuẫn với các mục khác của Chính sách này liên quan đến Dữ liệu người dùng Google, mục này được ưu tiên áp dụng.
+
+### 1. Dữ liệu Google mà Chúng Tôi truy cập
+Chúng Tôi chỉ yêu cầu các quyền truy cập (OAuth scopes) tối thiểu cần thiết cho tính năng mà Khách hàng chủ động sử dụng, cụ thể:
+
+- Địa chỉ email của tài khoản Google (scope `email`);
+- Họ tên và ảnh đại diện công khai trong hồ sơ Google (scope `profile`);
+- Mã định danh tài khoản Google (scope `openid`).
+
+Chúng Tôi không truy cập thư Gmail, danh bạ, lịch, tệp Google Drive hoặc dữ liệu Google khác ngoài các nội dung trên. Nếu bổ sung quyền truy cập mới, Chúng Tôi sẽ cập nhật Chính sách này và chỉ truy cập sau khi Khách hàng đồng ý rõ ràng trên màn hình cấp quyền của Google.
+
+### 2. Cách Chúng Tôi sử dụng Dữ liệu người dùng Google
+Dữ liệu người dùng Google chỉ được sử dụng để:
+
+- Xác thực và đăng nhập Khách hàng vào hệ thống của Chúng Tôi;
+- Tạo, liên kết và quản lý tài khoản ID Chúng Tôi (id.thebase.vn);
+- Hiển thị tên, ảnh đại diện và liên hệ với Khách hàng về dịch vụ đang sử dụng.
+
+Chúng Tôi không sử dụng Dữ liệu người dùng Google cho mục đích nào khác ngoài các mục đích trên.
+
+### 3. Lưu trữ và bảo vệ
+- Dữ liệu người dùng Google được lưu trữ trên hệ thống của Chúng Tôi, được mã hóa khi truyền tải và áp dụng kiểm soát truy cập, chỉ nhân sự được phân quyền mới có thể truy cập;
+- Chúng Tôi lưu trữ dữ liệu này chừng nào tài khoản của Khách hàng còn hoạt động, trừ trường hợp pháp luật yêu cầu lưu trữ lâu hơn theo Mục 5.4 Phần A.
+
+### 4. Chia sẻ và tiết lộ
+Chúng Tôi không bán Dữ liệu người dùng Google và không chia sẻ cho bên thứ ba, trừ các trường hợp: (i) được Khách hàng đồng ý; (ii) cần thiết để cung cấp hoặc cải thiện tính năng mà Khách hàng đang sử dụng, thông qua các nhà cung cấp dịch vụ hạ tầng chịu ràng buộc bảo mật tương đương; (iii) tuân thủ pháp luật hoặc yêu cầu hợp pháp của cơ quan nhà nước có thẩm quyền; (iv) phục vụ mục đích an ninh, chống gian lận hoặc sự cố kỹ thuật; (v) sáp nhập, mua lại hoặc bán tài sản, với điều kiện Khách hàng được thông báo trước.
+
+### 5. Cam kết Sử dụng có giới hạn (Limited Use)
+Việc sử dụng và chuyển giao thông tin nhận được từ Google API sang bất kỳ ứng dụng nào khác của Chúng Tôi sẽ tuân thủ [Chính sách dữ liệu người dùng của Google API Services](https://developers.google.com/terms/api-services-user-data-policy), bao gồm các yêu cầu về Sử dụng có giới hạn (*The use and transfer to any other app of information received from Google APIs will adhere to [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements*).
+
+Cụ thể, Chúng Tôi cam kết:
+
+- Chỉ sử dụng Dữ liệu người dùng Google để cung cấp hoặc cải thiện các tính năng hướng tới người dùng, hiển thị rõ ràng trong ứng dụng;
+- Không chuyển giao hoặc bán Dữ liệu người dùng Google cho bên thứ ba như nhà môi giới dữ liệu, nền tảng quảng cáo hoặc bên bán lại thông tin, ngoại trừ các trường hợp nêu tại Mục 4;
+- Không sử dụng Dữ liệu người dùng Google để phục vụ quảng cáo, bao gồm quảng cáo cá nhân hóa hoặc quảng cáo theo sở thích;
+- Không cho phép con người đọc Dữ liệu người dùng Google, trừ khi: được Khách hàng đồng ý rõ ràng đối với từng nội dung cụ thể; cần thiết cho mục đích an ninh (như điều tra lạm dụng); để tuân thủ pháp luật; hoặc dữ liệu đã được tổng hợp, ẩn danh và dùng cho vận hành nội bộ theo quy định pháp luật;
+- Không sử dụng Dữ liệu người dùng Google để huấn luyện mô hình AI/học máy tổng quát.
+
+### 6. Thu hồi quyền truy cập và xóa dữ liệu
+- Khách hàng có thể thu hồi quyền truy cập của Chúng Tôi bất kỳ lúc nào tại [Quyền truy cập của tài khoản Google](https://myaccount.google.com/permissions);
+- Khách hàng có thể yêu cầu xóa Dữ liệu người dùng Google đã lưu trữ bằng cách gửi yêu cầu qua [hệ thống ID của Chúng Tôi](https://id.thebase.vn) hoặc email [community@thebase.vn](mailto:community@thebase.vn). Chúng Tôi sẽ xóa dữ liệu theo quy trình và thời hạn tại Mục 7.1 Phần A, trừ các trường hợp pháp luật yêu cầu phải lưu trữ.
 
 ## D. Nguyên tắc và cam kết bảo mật thông tin của Chúng Tôi
 Chúng Tôi cam kết tôn trọng và bảo vệ quyền riêng tư của Khách hàng trong suốt quá trình cung cấp dịch vụ. Các nguyên tắc bảo mật này là nền tảng định hướng cho mọi hoạt động xử lý dữ liệu nhằm bảo đảm an toàn, bảo mật và duy trì uy tín của Chúng Tôi.
