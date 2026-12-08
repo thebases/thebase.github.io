@@ -89,9 +89,6 @@ msgstr "Chọn công cụ phù hợp với công việc của bạn. Mỗi sản
 
 
 
-msgid "Open-source products are Apache-2.0 or MIT licensed; see each repository."
-msgstr "Các sản phẩm mã nguồn mở dùng giấy phép Apache-2.0 hoặc MIT; xem từng kho mã."
-
 msgid "HTML-first UI components. Add a CDN link, no build step."
 msgstr "Thành phần UI ưu tiên HTML. Thêm một liên kết CDN, không cần bước build."
 
@@ -209,8 +206,8 @@ msgstr "Ứng dụng email sẽ mở với nội dung đã soạn sẵn. Hãy b�
 msgid "The Base is a product brand name of UNICUBE JSC."
 msgstr "The Base là tên thương hiệu sản phẩm của Công ty Cổ phần UNICUBE."
 
-msgid "Privacy"
-msgstr "Bảo mật"
+msgid "Privacy policy"
+msgstr "Chính sách bảo mật"
 
 msgid "Privacy policy | The Base"
 msgstr "Chính sách bảo mật | The Base"
