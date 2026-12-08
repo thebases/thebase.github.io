@@ -41,6 +41,10 @@ jobs:
       - name: Build blog
         run: make blog
 
+      # Renders the privacy policy into the static privacy/index.html so crawlers can read it.
+      - name: Build privacy page
+        run: make privacy
+
       - name: Stage site
         run: |
           mkdir _site

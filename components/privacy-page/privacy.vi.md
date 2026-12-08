@@ -408,8 +408,8 @@ Dữ liệu người dùng Google chỉ được sử dụng để:
 Chúng Tôi không sử dụng Dữ liệu người dùng Google cho mục đích nào khác ngoài các mục đích trên.
 
 ### 3. Lưu trữ và bảo vệ
-- Dữ liệu người dùng Google được lưu trữ trên hệ thống của Chúng Tôi, được mã hóa khi truyền tải và áp dụng kiểm soát truy cập, chỉ nhân sự được phân quyền mới có thể truy cập;
-- Chúng Tôi lưu trữ dữ liệu này chừng nào tài khoản của Khách hàng còn hoạt động, trừ trường hợp pháp luật yêu cầu lưu trữ lâu hơn theo Mục 5.4 Phần A.
+- Bảo vệ: Dữ liệu người dùng Google được lưu trữ trên hệ thống của Chúng Tôi, được mã hóa khi truyền tải (TLS/SSL) và áp dụng kiểm soát truy cập, chỉ nhân sự được phân quyền mới có thể truy cập;
+- Thời hạn lưu trữ: Chúng Tôi chỉ lưu trữ dữ liệu này chừng nào tài khoản của Khách hàng còn hoạt động. Khi Khách hàng xóa tài khoản, thu hồi quyền truy cập hoặc yêu cầu xóa dữ liệu, Chúng Tôi sẽ xóa trong vòng 72 giờ làm việc sau khi xác nhận yêu cầu hợp lệ. Chúng Tôi chỉ giữ lại bản sao khi pháp luật yêu cầu (theo Mục 5.4 và 7.1 Phần A) và sẽ xóa hoặc hủy dữ liệu khi hết thời hạn lưu trữ đó.
 
 ### 4. Chia sẻ và tiết lộ
 Chúng Tôi không bán Dữ liệu người dùng Google và không chia sẻ cho bên thứ ba, trừ các trường hợp: (i) được Khách hàng đồng ý; (ii) cần thiết để cung cấp hoặc cải thiện tính năng mà Khách hàng đang sử dụng, thông qua các nhà cung cấp dịch vụ hạ tầng chịu ràng buộc bảo mật tương đương; (iii) tuân thủ pháp luật hoặc yêu cầu hợp pháp của cơ quan nhà nước có thẩm quyền; (iv) phục vụ mục đích an ninh, chống gian lận hoặc sự cố kỹ thuật; (v) sáp nhập, mua lại hoặc bán tài sản, với điều kiện Khách hàng được thông báo trước.
@@ -421,9 +421,10 @@ Cụ thể, Chúng Tôi cam kết:
 
 - Chỉ sử dụng Dữ liệu người dùng Google để cung cấp hoặc cải thiện các tính năng hướng tới người dùng, hiển thị rõ ràng trong ứng dụng;
 - Không chuyển giao hoặc bán Dữ liệu người dùng Google cho bên thứ ba như nhà môi giới dữ liệu, nền tảng quảng cáo hoặc bên bán lại thông tin, ngoại trừ các trường hợp nêu tại Mục 4;
-- Không sử dụng Dữ liệu người dùng Google để phục vụ quảng cáo, bao gồm quảng cáo cá nhân hóa hoặc quảng cáo theo sở thích;
+- Không sử dụng Dữ liệu người dùng Google để phục vụ quảng cáo dưới bất kỳ hình thức nào, bao gồm quảng cáo cá nhân hóa, quảng cáo tiếp thị lại hoặc quảng cáo theo sở thích;
+- Không sử dụng hoặc chuyển giao Dữ liệu người dùng Google để đánh giá mức độ tín nhiệm hoặc cho mục đích cho vay, và không sử dụng để xây dựng cơ sở dữ liệu không liên quan đến các tính năng nêu trên;
 - Không cho phép con người đọc Dữ liệu người dùng Google, trừ khi: được Khách hàng đồng ý rõ ràng đối với từng nội dung cụ thể; cần thiết cho mục đích an ninh (như điều tra lạm dụng); để tuân thủ pháp luật; hoặc dữ liệu đã được tổng hợp, ẩn danh và dùng cho vận hành nội bộ theo quy định pháp luật;
-- Không sử dụng Dữ liệu người dùng Google để huấn luyện mô hình AI/học máy tổng quát.
+- Không sử dụng Dữ liệu người dùng Google để phát triển, cải thiện hoặc huấn luyện mô hình AI/học máy tổng quát hoặc không cá nhân hóa, và không chuyển giao cho bên thứ ba vì mục đích đó.
 
 ### 6. Thu hồi quyền truy cập và xóa dữ liệu
 - Khách hàng có thể thu hồi quyền truy cập của Chúng Tôi bất kỳ lúc nào tại [Quyền truy cập của tài khoản Google](https://myaccount.google.com/permissions);
