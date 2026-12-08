@@ -1,0 +1,10 @@
+<templates xml:space="preserve">
+  <t t-name="page.privacy">
+    <div>
+      <Seo title="t('Privacy policy | The Base')" description="t('How The Base collects, uses, shares and protects personal data and payment information, and the rights of customers.')" canonical="'https://thebase.vn/privacy'" lang="'vi'"/>
+      <article class="container py-5 post-body privacy-page" lang="vi">
+        <Markdown content="state.body" nodexUi="false"/>
+      </article>
+    </div>
+  </t>
+</templates>

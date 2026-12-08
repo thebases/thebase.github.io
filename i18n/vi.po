@@ -208,3 +208,12 @@ msgstr "Ứng dụng email sẽ mở với nội dung đã soạn sẵn. Hãy b�
 
 msgid "The Base is a product brand name of UNICUBE JSC."
 msgstr "The Base là tên thương hiệu sản phẩm của Công ty Cổ phần UNICUBE."
+
+msgid "Privacy"
+msgstr "Bảo mật"
+
+msgid "Privacy policy | The Base"
+msgstr "Chính sách bảo mật | The Base"
+
+msgid "How The Base collects, uses, shares and protects personal data and payment information, and the rights of customers."
+msgstr "Cách The Base thu thập, sử dụng, chia sẻ và bảo vệ dữ liệu cá nhân, thông tin thanh toán, cùng quyền của khách hàng."

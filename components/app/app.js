@@ -7,8 +7,9 @@ import { ProductsPage } from "../products-page/products-page.js";
 import { BlogPage } from "../blog-page/blog-page.js";
 import { PostPage } from "../post-page/post-page.js";
 import { SupportPage } from "../support-page/support-page.js";
+import { PrivacyPage } from "../privacy-page/privacy-page.js";
 
-const pages = { home: HomePage, products: ProductsPage, blog: BlogPage, post: PostPage, support: SupportPage };
+const pages = { home: HomePage, products: ProductsPage, blog: BlogPage, post: PostPage, support: SupportPage, privacy: PrivacyPage };
 
 // The one root: keeps header and footer on screen and swaps the page whenever the address hash changes.
 export class App extends Component {

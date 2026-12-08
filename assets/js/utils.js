@@ -6,7 +6,7 @@ export function parseRoute() {
   if (parts[0] === "blog" && parts[1] === "tag") return { page: "blog", tag: parts[2] || "" };
   if (parts[0] === "blog" && parts[1] === "group") return { page: "blog", group: parts.slice(2).join("/") };
   if (parts[0] === "blog" && parts[1]) return { page: "post", slug: parts.slice(1).join("/") };
-  const page = ["products", "blog", "support"].includes(parts[0]) ? parts[0] : "home";
+  const page = ["products", "blog", "support", "privacy"].includes(parts[0]) ? parts[0] : "home";
   return { page, contact: parts[0] === "contact" };
 }
 
